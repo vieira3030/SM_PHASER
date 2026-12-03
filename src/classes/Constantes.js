@@ -1,5 +1,5 @@
 // =====================================================================================================
-//  CONSTANTES GLOBAIS DO JOGO  —  GUIA "ONDE MUDAR O QUÊ" (útil para a defesa)
+//  CONSTANTES GLOBAIS DO JOGO  
 // =====================================================================================================
 //  Velocidade dos carros ............ VEL_NORMAL / VEL_AMB / VEL_EV (aqui, em px/s)
 //  Aceleração / travagem ............ ACELERACAO / TRAVAGEM (aqui)
